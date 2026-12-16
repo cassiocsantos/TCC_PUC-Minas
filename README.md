@@ -39,4 +39,4 @@ Utilizando a base pública de dados reais do e-commerce brasileiro disponibiliza
 * `KNIME workflow.svg` — Diagrama do fluxo de processamento de texto e análise de sentimentos.
 * `Cloud Sentimentos.png` — Visualização dos termos mais relevantes extraídos das avaliações.
 * `olist_*_dataset.csv` — Bases de dados públicas utilizadas (pedidos, clientes, produtos e avaliações).
-(Nota: depois q
+
